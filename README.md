@@ -38,6 +38,20 @@ flowchart LR
 ```
 ---
 
+## PCB Design
+
+<p align="center">
+  <img src="Images/top.png" alt="PCB Front View" width="60%">
+  <br>
+  <i><b>Top View</b></i>
+  <br><br>
+  <img src="Images/bottom.png" alt="PCB Back View" width="60%">
+  <br>
+  <i><b>Bottom View</b></i>
+</p>
+
+---
+
 
 ## License
 
